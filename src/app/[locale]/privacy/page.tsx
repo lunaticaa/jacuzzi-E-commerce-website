@@ -1,0 +1,1 @@
+export default function Privacy(){ return <div className="container-iran py-16 prose dark:prose-invert"><h1>حریم خصوصی</h1><p>اطلاعات شما نزد ایران محفوظ است...</p></div>}

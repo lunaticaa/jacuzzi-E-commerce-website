@@ -1,0 +1,1 @@
+export default function Terms(){ return <div className="container-iran py-16 prose dark:prose-invert"><h1>قوانین و مقررات</h1><p>متن قوانین فروشگاه ایران...</p></div>}

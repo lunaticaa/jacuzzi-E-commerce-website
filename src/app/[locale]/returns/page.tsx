@@ -1,0 +1,1 @@
+export default function Returns(){ return <div className="container-iran py-16 prose dark:prose-invert"><h1>سیاست بازگشت کالا</h1><p>۷ روز ضمانت بازگشت...</p></div>}
