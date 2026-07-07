@@ -43,7 +43,7 @@ export async function POST(req: NextRequest) {
     const accessToken = await signAccessToken({
       sub: user.id,
       phone: user.phone,
-      role: user.role,
+      role: user.role as 'CUSTOMER' | 'ADMIN',
       name: user.fullName,
     });
     const refreshToken = await createSession(user.id, req.headers.get('user-agent')||undefined, ip);
