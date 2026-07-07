@@ -104,8 +104,8 @@ async function main() {
       metaDescFa: 'جکوزی ۶ نفره ایران پرو با ۴۸ جت و گارانتی ۵ ساله. ارسال رایگان.',
       metaDescEn: 'Iran Pro 6-person jacuzzi 48 jets 5yr warranty free shipping.',
       images: [
-        { url: 'https://images.unsplash.com/photo-1540553016722-983e48a2cd10?w=800', altFa: 'جکوزی لوکس ۶ نفره', altEn: '6-person luxury jacuzzi' },
-        { url: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800', altFa: 'نمای داخلی جکوزی', altEn: 'jacuzzi interior' },
+        { url: 'https://images.unsplash.com/photo-1634253539564-8887939e239f?w=800', altFa: 'جکوزی لوکس ۶ نفره', altEn: '6-person luxury jacuzzi' },
+        { url: 'https://images.unsplash.com/photo-1708630283392-678476d547f8?w=800', altFa: 'نمای بیرونی جکوزی لوکس', altEn: 'luxury jacuzzi exterior view' },
       ]
     },
     {
@@ -133,7 +133,7 @@ async function main() {
         volume: '280 L'
       },
       images: [
-        { url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800', altFa: 'وان مدرن ایستاده', altEn: 'modern freestanding bathtub' },
+        { url: 'https://images.unsplash.com/photo-1636004482498-7b96b604a2ce?w=800', altFa: 'وان مدرن ایستاده', altEn: 'modern freestanding bathtub' },
       ]
     },
     {
@@ -162,7 +162,7 @@ async function main() {
         power: '2.2 kW'
       },
       images: [
-        { url: 'https://images.unsplash.com/photo-1564540574859-0dfb63985953?w=800', altFa: 'جکوزی ۴ نفره', altEn: '4 person jacuzzi' },
+        { url: 'https://images.unsplash.com/photo-1709035132887-20ccf1a426d8?w=800', altFa: 'جکوزی ۴ نفره کامپکت', altEn: '4 person compact jacuzzi' },
       ]
     },
     {
@@ -190,7 +190,7 @@ async function main() {
         warrantyEn: '4 years',
       },
       images: [
-        { url: 'https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=800', altFa: 'وان گوشه هیدروماساژ', altEn: 'corner hydro massage bathtub' }
+        { url: 'https://images.unsplash.com/photo-1706300896410-dc8ef9f5ed83?w=800', altFa: 'وان گوشه هیدروماساژ', altEn: 'corner hydro massage bathtub' }
       ]
     },
     {
@@ -220,7 +220,8 @@ async function main() {
         volume: '1800 L'
       },
       images: [
-        { url: 'https://images.unsplash.com/photo-1540553016722-983e48a2cd10?w=800', altFa: 'جکوزی VIP ۸ نفره', altEn: 'VIP 8 person jacuzzi' }
+        { url: 'https://images.unsplash.com/photo-1713270232684-b63930585172?w=800', altFa: 'جکوزی VIP ۸ نفره', altEn: 'VIP 8 person jacuzzi' },
+        { url: 'https://images.unsplash.com/photo-1551816646-4fd06940db4e?w=800', altFa: 'نمای جانبی جکوزی VIP', altEn: 'VIP jacuzzi side view' }
       ]
     },
     {
@@ -247,7 +248,7 @@ async function main() {
         warrantyEn: '2 years',
       },
       images: [
-        { url: 'https://images.unsplash.com/photo-1564540583246-934409427776?w=800', altFa: 'وان مینیمال', altEn: 'minimalist bathtub' }
+        { url: 'https://images.unsplash.com/photo-1723040211147-c843091a9142?w=800', altFa: 'وان مینیمال', altEn: 'minimalist bathtub' }
       ]
     }
   ];
