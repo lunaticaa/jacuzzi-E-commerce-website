@@ -9,14 +9,22 @@ import { Link } from '@/navigation';
 export const revalidate = 60;
 
 export async function generateStaticParams() {
-  const products = await prisma.product.findMany({ select: { slug: true }, take: 50 });
-  const categories = await prisma.category.findMany({ select: { slug: true } });
-  // products + categories share same [slug] route
-  return [
-    ...products.map(p => ({ slug: p.slug })),
-    ...categories.map(c => ({ slug: c.slug })),
-    ...['fa','en'].flatMap(locale => [])
-  ];
+  try {
+    const products = await prisma.product.findMany({ select: { slug: true }, take: 50 });
+    const categories = await prisma.category.findMany({ select: { slug: true } });
+    // products + categories share same [slug] route
+    return [
+      ...products.map(p => ({ slug: p.slug })),
+      ...categories.map(c => ({ slug: c.slug })),
+      ...['fa','en'].flatMap(locale => [])
+    ];
+  } catch (e) {
+    // DB may not be migrated/seeded yet at build time (e.g. first deploy).
+    // Returning an empty list just skips static pre-rendering for this
+    // route; pages will still render on-demand once the DB is ready.
+    console.warn('generateStaticParams: skipping pre-render, DB not ready:', e);
+    return [];
+  }
 }
 
 export async function generateMetadata({ params }: { params: { locale: string; slug: string }}) {
